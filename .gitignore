@@ -1,0 +1,30 @@
+# Qt 编译产物
+**/build-*/
+**/Makefile
+**/*.o
+**/*.obj
+**/moc_*.cpp
+**/ui_*.h
+**/qrc_*.cpp
+
+# 第三方库编译产物（保留源码和构建脚本）
+3rdparty/src/*/build/
+3rdparty/mingw73_32/
+
+# IDE
+*.pro.user
+*.autosave
+.qtc_clangd/
+.idea/
+.vs/
+.vscode/
+
+# Windows
+Thumbs.db
+*.exe
+*.dll
+*.dylib
+*.so
+*.dmg
+*.app
+Desktop.ini
